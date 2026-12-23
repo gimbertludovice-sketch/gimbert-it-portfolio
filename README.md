@@ -1,32 +1,34 @@
-👤 Gimbert Ludovice — Interactive BSIT Portfolio
-Welcome to my 4-in-1 web portfolio! I am Gimbert Ludovice, a first-year student pursuing a BS in Information Technology Specialized in Mobile and Website Development. This project is a compilation of our academic activities built using modern HTML5, CSS3, and JavaScript.
+# Gimbert Ludovice | BSIT Digital Portfolio
 
-Total Score: 90 pts 🚀
+Welcome to the repository for my personal digital portfolio website! I am a 3rd-year Bachelor of Science in Information Technology (BSIT) student at Trimex Colleges specializing in **Mobile and Website Development**.
 
-🗂️ Activity Contents
-This portfolio is built as a Single Page Application (SPA) featuring sliding transitions and tab navigation for a smooth user experience:
+This portfolio highlights my live web projects, technical skills, academic background, work experience, and thoughts on web development.
 
-1. 👤 Activity 1: Personal Introduction (20 Points)
-A modern "Glassmorphism" card introducing myself, my course (Specialized in Mobile and Website Development), and my hobbies such as chess and coding.
+## 🚀 Features
 
-2. 🏷️ Activity 2: Semantic HTML5 Page (20 Points)
-A page designed using proper semantic tags (header, nav, main, section, article, footer, center) to ensure accessibility and correct SEO structure.
+* **Responsive Design:** Built with a mobile-first approach using HTML5, CSS3 (Flexbox & Grid), and vanilla JavaScript.
+* **Interactive Project Showcase:** Filterable gallery and project cards featuring live deployment previews.
+* **Articles & Notes:** A dedicated section sharing insights on web development, accessible UI systems, and design.
+* **Contact Section:** Direct links for collaboration, feedback, or opportunities, including a quick email form trigger.
 
-3. 🖼️ Activity 3: Technology Gallery (30 Points)
-A responsive gallery showcasing three major fields in technology: Web Dev, AI/ML, and Mobile Dev—complete with ARIA labels, alt text, and figcaptions.
+## 🛠️ Tech Stack & Tools
 
-4. 📝 Activity 4: Student Registration Form (20 Points)
-A student registration form with built-in HTML5 validation (Full Name, Email, Date of Birth, and a Password with a minimum length of 8 characters) featuring an interactive shake animation on input error.
+* **Languages:** HTML5, CSS3, JavaScript (Basics)
+* **Layout & Design:** Flexbox, CSS Grid, Responsive Design, UI/UX Principles
+* **Deployment & Productivity:** GitHub Pages, WPS / MS Office, MS Teams
 
-🛠️ Technologies Used
-HTML5 - For structure and semantic elements.
+## 📂 Featured Projects
 
-CSS3 - For beautiful layout, transitions, animations, and custom properties (CSS variables).
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| **IT Portfolio Workspace** | A responsive web ecosystem outlining profiles and student activities. | HTML5, CSS3 |
+| **Web System UI/UX Restaurant** | An interactive platform exploring structural layout manipulation and complex interfaces. | UI Design, CSS Grid |
+| **Personal Web Blog Space** | A clean web workspace with stylized components for articles and content feeds. | HTML5, CSS3 |
 
-JavaScript (ES6+) - For sliding viewports, tab switching, password toggle, and form handling.
+## 🏃‍♂️ Running Locally
 
-🚀 How to Run the Project
-Clone this repository:
+If you'd like to run this project locally on your machine:
 
-Bash
-git clone https://github.com/your-username/gimbert-it-portfolio.git
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/gimbertludovice-sketch/YOUR-REPO-NAME.git](https://github.com/gimbertludovice-sketch/YOUR-REPO-NAME.git)
